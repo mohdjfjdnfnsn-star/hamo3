@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>حامو - مصمم ومطوّر مواقع</title>
+<meta name="claude:search" content="موقع شخصي لمصمم ومطوّر مواقع عربي. بيبدأ بمفتاح نور على الحيطة تقلبه فتنوّر الغرفة. فيه معرض أعمال بنماذج مواقع لمحلات وشركات، وخدمات، ونموذج طلب يبعت تفاصيل الموقع المطلوب على واتساب.">
+<meta name="description" content="حمو - مصمم ومطوّر مواقع للمحلات والعيادات والشركات. شوف أعمالي واطلب موقعك على واتساب.">
+<meta property="og:title" content="حمو - مصمم ومطوّر مواقع">
+<meta property="og:description" content="مواقع للمحلات والعيادات والشركات، واطلب موقعك على واتساب.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@400;700&display=swap">
+<style>
+@property --r{syntax:"<percentage>";inherits:false;initial-value:0%}
+:root{--bg:#0f1b1f;--panel:#16272c;--paper:#eef3ee;--mut:#9fb3b0;--amber:#e0b66f;--coral:#d98a6c;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--paper);font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.8}
+body.locked{overflow:hidden}
+h1,h2,h3{font-family:"Reem Kufi",Tahoma,sans-serif;font-weight:700;margin:0;line-height:1.25}
+a{color:inherit}
+.wrap{max-width:1100px;margin:auto;padding:0 5vw}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(15,27,31,.93);display:flex;justify-content:space-between;align-items:center;padding:12px 5vw}
+nav b{font:700 24px "Reem Kufi",sans-serif;color:var(--amber)}
+nav a{text-decoration:none;color:var(--mut);margin-inline-start:18px;font-size:15px}
+.btn{display:inline-block;background:var(--amber);color:#1a1200;border:0;border-radius:12px;padding:12px 26px;font:600 17px "IBM Plex Sans Arabic",sans-serif;cursor:pointer;text-decoration:none}
+.btn.o{background:none;color:var(--paper);border:2px solid #3a5057}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,#sw:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.hero{padding:12vh 0 8vh}
+.hero h1{font-size:clamp(52px,12vw,130px)}
+.hero p{font-size:20px;max-width:28em;color:var(--mut)}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+section{padding:7vh 0}
+h2{font-size:clamp(32px,6vw,52px);margin-bottom:8px}
+.sub{color:var(--mut);margin:0 0 28px}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.svc div{background:var(--panel);border-radius:18px;padding:24px;border-top:4px solid var(--coral)}
+.svc div:nth-child(2){border-color:var(--amber)}
+.svc div:nth-child(3){border-color:#7fb8a4}
+.svc h3{font-size:26px}.svc p{margin:6px 0 0;color:var(--mut)}
+.work{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.pj{background:var(--panel);border-radius:18px;overflow:hidden;text-decoration:none;display:block;transition:transform .25s}
+.pj:hover{transform:translateY(-5px)}
+.th{height:170px;background:linear-gradient(135deg,var(--a),var(--b));position:relative}
+.th:before{content:"";position:absolute;inset:22px 30px 0;background:rgba(255,255,255,.92);border-radius:10px 10px 0 0;
+background-image:radial-gradient(circle at 12px 11px,#ff6b4a 4px,transparent 5px),radial-gradient(circle at 28px 11px,#ffb703 4px,transparent 5px),radial-gradient(circle at 44px 11px,#5fc9a8 4px,transparent 5px)}
+.th:after{content:"";position:absolute;inset:60px 50px 0;background:linear-gradient(var(--a) 0 12px,transparent 12px 24px,#c9d3d1 24px 34px,transparent 34px 44px,#c9d3d1 44px 54px,transparent 54px);opacity:.85;border-radius:6px 6px 0 0}
+.pj div.t{padding:16px 20px 20px}
+.pj h3{font-size:24px}.pj p{margin:2px 0 0;color:var(--mut);font-size:15px}
+.tag{display:inline-block;font-size:13px;background:#233a41;border-radius:99px;padding:1px 12px;margin-top:8px;color:var(--amber)}
+form{background:var(--panel);border-radius:20px;padding:clamp(20px,4vw,36px);display:grid;gap:16px;max-width:680px}
+label{display:grid;gap:4px;font-weight:500}
+input,select,textarea{font:400 16px "IBM Plex Sans Arabic",sans-serif;background:#0f1b1f;color:var(--paper);border:1px solid #3a5057;border-radius:10px;padding:11px 14px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.two{grid-template-columns:1fr}}
+#msg{color:var(--coral);min-height:1.5em;margin:0}
+footer{padding:30px 5vw 50px;text-align:center;color:var(--mut)}
+/* intro */
+#intro{position:fixed;inset:0;z-index:20;background:radial-gradient(circle at 50% 50%,transparent var(--r),#05090a calc(var(--r) + 22%));transition:--r 1.8s ease-out,opacity .7s ease 1.7s;display:grid;place-items:center}
+#intro.lit{--r:140%;opacity:0;pointer-events:none}
+#plate{width:130px;height:200px;border-radius:18px;background:#d8d3c6;display:grid;place-items:center;box-shadow:0 0 0 6px #b9b3a3 inset}
+#sw{width:56px;height:110px;border-radius:10px;border:0;cursor:pointer;background:linear-gradient(#f4f1e8 0 50%,#bdb7a6 50%);box-shadow:0 6px 10px rgba(0,0,0,.45);transition:transform .35s}
+#intro.lit #sw{transform:rotate(180deg)}
+#hint{position:absolute;bottom:14vh;width:100%;text-align:center;font:600 20px "IBM Plex Sans Arabic",sans-serif;color:var(--mut);transition:opacity .4s}
+#intro.lit #hint{opacity:0}
+@media (prefers-reduced-motion:reduce){#intro{display:none}}
+
+button.pj{border:0;width:100%;text-align:right;font:inherit;color:inherit;cursor:pointer;padding:0}
+#dv{position:fixed;inset:0;z-index:30;background:var(--bg);display:none;overflow-y:auto}
+#dv.on{display:block}
+#bar{position:sticky;top:0;z-index:2;background:#0f1b1f;padding:calc(10px + env(safe-area-inset-top,0px)) 5vw 10px;display:flex;align-items:center;gap:14px}
+#bar span{color:var(--mut);font-size:14px}
+#dc{background:var(--dbg);color:var(--dink)}
+#dc .hero{padding:8vh 5vw 6vh;background:linear-gradient(135deg,var(--da),var(--db));color:#fff}
+#dc .hero h1{font-size:clamp(36px,8vw,76px);max-width:12em}#dc .hero p{font-size:19px;max-width:28em;opacity:.92}
+#dc .hero .btn{background:#fff;color:#111;margin-top:10px}
+#dc section{padding:6vh 5vw;max-width:1100px;margin:auto}#dc h2{font-size:clamp(26px,5vw,42px);margin-bottom:16px}
+#dc .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+#dc .c{background:var(--dcard);border-radius:18px;padding:18px}
+#dc .c i{display:block;height:100px;border-radius:12px;background:linear-gradient(135deg,var(--da),var(--db));margin-bottom:12px;opacity:.85}
+#dc .c h3{font-size:22px}#dc .c p{margin:2px 0;opacity:.75;font-size:15px}#dc .pr{font-weight:700;color:var(--da);font-size:19px}
+#dc .x{background:var(--dcard);border-radius:18px;padding:22px;display:grid;gap:12px;max-width:520px}
+#dc input,#dc select{background:var(--dbg);color:var(--dink)}
+#dc .go{background:var(--da);color:#fff}
+#dm{margin:0;font-weight:600;color:var(--da);min-height:1.6em}
+.note{display:inline-block;font:700 28px "Aref Ruqaa",serif;color:var(--amber);transform:rotate(-3deg);margin-bottom:6px}
+.hero h1{text-decoration:underline wavy var(--amber);text-decoration-thickness:4px;text-underline-offset:14px}
+.about{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}
+.mono{width:120px;height:120px;border-radius:50%;background:var(--amber);color:#1a1200;display:grid;place-items:center;font:700 64px "Reem Kufi",sans-serif;transform:rotate(-5deg);box-shadow:6px 6px 0 var(--coral)}
+.about p{margin:0 0 10px;font-size:18px;max-width:34em}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:26px}
+.steps div{background:var(--panel);border-radius:16px;padding:18px;border-right:4px solid var(--amber)}
+.steps b{font:700 22px "Aref Ruqaa",serif;color:var(--amber)}
+.steps p{margin:4px 0 0;color:var(--mut);font-size:15px}
+.pj:nth-child(odd){transform:rotate(-.7deg)}.pj:nth-child(even){transform:rotate(.6deg)}
+.pj:nth-child(n):hover{transform:rotate(0) translateY(-5px)}
+@media(max-width:560px){.about{grid-template-columns:1fr;justify-items:start}}
+.th:before,.th:after{display:none}
+.th svg{position:absolute;inset:0;width:100%;height:100%}
+#dc .c i svg{width:100%;height:100%}
+#dc .hero{display:grid;grid-template-columns:1fr minmax(180px,340px);gap:24px;align-items:center}
+#dc .hs{height:200px}#dc .hs svg{width:100%;height:100%}
+@media(max-width:640px){#dc .hero{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="locked">
+<div id="intro">
+ <div id="plate"><button id="sw" aria-label="اقلب مفتاح النور"></button></div>
+ <div id="hint">اقلب المفتاح عشان تنوّر</div>
+</div>
+
+<nav><b>حامو</b><div><a href="#work">أعمالي</a><a href="#services">خدماتي</a><a href="#order">اطلب موقعك</a></div></nav>
+
+<header class="wrap hero">
+ <span class="note">أهلاً بيك في ورشتي</span><h1>أنا حامو</h1>
+ <p>بصمم وببرمج مواقع للمحلات والشركات والمشاريع الصغيرة، وكل موقع بشتغل عليه بنفسي من الفكرة لحد ما ينزل. بتكلمني أنا مباشرة، وأنا اللي برد عليك.</p>
+ <div class="acts"><a class="btn" href="#order">اطلب موقعك دلوقتي</a><a class="btn o" href="#work">شوف أعمالي</a></div>
+</header>
+
+<section id="about"><div class="wrap">
+ <div class="about"><div class="mono">ح</div><div>
+  <h2>مين أنا</h2>
+  <p>أنا حامو. بحب أعمل مواقع بسيطة وواضحة تفيد صاحب الشغل، مش مواقع شكلها حلو وخلاص.</p>
+  <p>لو عندك محل أو عيادة أو فكرة، احكيلي عنها بكلامك العادي، وأنا أتولى الباقي.</p>
+ </div></div>
+ <div class="steps">
+  <div><b>الأول</b><p>تحكيلي عن شغلك وعايز الموقع يعمل إيه.</p></div>
+  <div><b>بعدين</b><p>أبعتلك الموقع تشوفه وتقولي أعدّل إيه.</p></div>
+  <div><b>وفي الآخر</b><p>أنزّله لك على رابط، وتبدأ تستقبل طلباتك.</p></div>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <h2>أقدر أعملك إيه</h2><p class="sub">اختار اللي يناسب شغلك، وأنا أظبطه على ذوقك.</p>
+ <div class="svc">
+  <div><h3>موقع تعريفي</h3><p>صفحات عن شغلك وخدماتك وطرق التواصل معاك.</p></div>
+  <div><h3>متجر وقائمة منتجات</h3><p>منيو أو منتجات بأسعارها، وزبونك يختار ويطلب.</p></div>
+  <div><h3>صفحة هبوط</h3><p>صفحة واحدة لإعلان أو منتج، هدفها إن الزبون يتواصل معاك.</p></div>
+  <div><h3>موقع بورتفوليو</h3><p>معرض لأعمالك وخبرتك، وزبونك يتواصل معاك منه على طول.</p></div>
+ </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+ <h2>أعمالي</h2><p class="sub">مواقع اشتغلت عليها، دوس على أي كارت يفتح لك نموذج الموقع جوه صفحتك.</p>
+ <div class="work" id="work-grid"></div>
+</div></section>
+
+<section id="order"><div class="wrap">
+ <h2>اطلب موقعك</h2><p class="sub">املا البيانات دي وهتتحوّل لرسالة جاهزة على واتساب، وأنا اللي برد عليك بنفسي في أقرب وقت.</p>
+ <form id="f" novalidate>
+  <div class="two">
+   <label>اسمك<input id="n" autocomplete="name"></label>
+   <label>رقم موبايلك<input id="p" type="tel" inputmode="tel" autocomplete="tel"></label>
+  </div>
+  <label>نوع الموقع<select id="k"><option>موقع تعريفي</option><option>متجر أو منيو</option><option>صفحة هبوط</option><option>موقع بورتفوليو</option><option>حاجة تانية</option></select></label>
+  <label>احكيلي عن مشروعك<textarea id="d" placeholder="مثلاً: عندي محل ورد وعايز موقع فيه المنتجات وأسعارها"></textarea></label>
+  <p id="msg" role="alert"></p>
+  <button class="btn" type="submit">ابعت الطلب على واتساب</button>
+ </form>
+</div></section>
+
+<div id="dv"><div id="bar"><button class="btn o" id="bk">رجوع لأعمالي</button><span>نموذج من أعمالي</span></div><div id="dc"></div></div>
+<footer>اتصمم واتبرمج بإيد حامو. لو لقيت غلطة قولّي وأصلحها.</footer>
+
+<script>
+const WHATSAPP="201090085723"; /* رقمك بالصيغة الدولية بدون + */
+const D=[
+{n:"فرن الحارة",d:"متجر بيتزا بأسعار من ١٠٠ لـ ١٠٠٠ جنيه",tag:"متجر",a:"#b5574a",b:"#d9a85f",bg:"#1f1613",ink:"#f6e7cf",card:"#2a1913",h:"بيتزا طالعة من الفرن دلوقتي",p:"عجينة متخمرة ٢٤ ساعة وجبنة موتزاريلا، وسعر يناسب كل جيب.",cta:"اطلب دلوقتي",lt:"المنيو",xt:"اطلب بيتزتك",
+ L:[["مارجريتا","طماطم وموتزاريلا وريحان","١٠٠ جنيه"],["بيبروني","شرايح بيبروني وجبنة","١٤٠ جنيه"],["مشروم","مشروم مشوي وزعتر","١٧٠ جنيه"],["خضار","فلفل وزيتون وبصل","١٩٠ جنيه"],["دجاج باربيكيو","فراخ مشوية وصوص باربيكيو","٢٦٠ جنيه"],["رانش لحمة","لحمة مفرومة وصوص رانش","٣٤٠ جنيه"],["سوبريم","كل الإضافات","٤٨٠ جنيه"],["العائلة الكبيرة","٦٠ سم تكفي ٨ أشخاص","١٠٠٠ جنيه"]],
+ F:[["اسمك"],["عنوان التوصيل"],["اختار البيتزا","مارجريتا","بيبروني","مشروم","خضار","دجاج باربيكيو","رانش لحمة","سوبريم","العائلة الكبيرة"]],btn:"اطلب",msg:"وصلنا طلبك، وهيوصلك ساخن."},
+{n:"عيادة الابتسامة",d:"موقع عيادة أسنان وحجز المواعيد",tag:"نموذج",a:"#4f8f98",b:"#7fb5aa",bg:"#f3fafa",ink:"#12353b",card:"#ffffff",h:"ابتسامتك تستاهل دكتور بيحبها",p:"كشف وتنظيف وتجميل أسنان بأحدث الأجهزة، وحجز موعدك في دقيقة.",cta:"احجز موعد",lt:"خدماتنا",xt:"احجز موعدك",
+ L:[["كشف وتشخيص","فحص كامل وأشعة","١٥٠ جنيه"],["تنظيف وتبييض","جلسة واحدة","٤٠٠ جنيه"],["حشو عصب","بتخدير موضعي","٨٠٠ جنيه"],["تقويم أسنان","خطة حسب الحالة","من ٥٠٠٠ جنيه"]],
+ F:[["اسمك"],["اختار الخدمة","كشف","تنظيف","حشو عصب","تقويم"],["","","date"]],btn:"احجز",msg:"تم تسجيل طلب الحجز. هنتصل بيك لتأكيد الموعد."},
+{n:"ركن القهوة",d:"منيو كافيه وصور المكان",tag:"نموذج",a:"#b08968",b:"#7d5f47",bg:"#1d1410",ink:"#f4e6d4",card:"#2b1e17",h:"قهوة متحمصة على أصولها",p:"مشروبات ساخنة وباردة وحلويات صنع اليوم في مكان هادي.",cta:"اطلب دلوقتي",lt:"المنيو",xt:"اطلب من الكافيه",
+ L:[["إسبريسو","شوت مركّز","٤٥ جنيه"],["كابتشينو","بفوم كريمي","٦٥ جنيه"],["آيس لاتيه","بالفانيليا","٧٥ جنيه"],["كيكة الشوكولاتة","قطعة كبيرة","٩٥ جنيه"]],
+ F:[["اسمك"],["اختار المشروب","إسبريسو","كابتشينو","آيس لاتيه","كيكة الشوكولاتة"],["الكمية","","number"]],btn:"ابعت الطلب",msg:"وصلنا طلبك، وهيجهز في ١٠ دقايق."},
+{n:"بوتيك لمسة",d:"متجر ملابس حريمي",tag:"نموذج",a:"#a8667f",b:"#d1a0b2",bg:"#fff7fa",ink:"#3a1429",card:"#ffffff",h:"أناقة تناسب كل يوم",p:"فساتين وبلوزات وإكسسوارات جديدة كل أسبوع، وتوصيل لباب البيت.",cta:"تسوقي دلوقتي",lt:"وصل حديثاً",xt:"اطلبي قطعتك",
+ L:[["فستان سواريه","مقاسات من S لـ XL","١٢٠٠ جنيه"],["بلوزة كتان","ألوان متعددة","٣٥٠ جنيه"],["طرحة حرير","٣ ألوان","٢٢٠ جنيه"],["شنطة يد","جلد صناعي","٤٨٠ جنيه"]],
+ F:[["اسمك"],["عنوان التوصيل"],["اختاري المقاس","S","M","L","XL"]],btn:"اطلبي",msg:"تم استلام طلبك، والتوصيل خلال ٣ أيام."},
+{n:"شحن سريع",d:"موقع شركة شحن وتتبع الطلبات",tag:"نموذج",a:"#5b73b5",b:"#8fa3d3",bg:"#f2f5ff",ink:"#14204f",card:"#ffffff",h:"شحنتك توصل في معادها",p:"توصيل لكل المحافظات مع تتبع الشحنة لحظة بلحظة.",cta:"تتبع شحنتك",lt:"خدماتنا",xt:"تتبع شحنتك",
+ L:[["توصيل في نفس اليوم","داخل المدينة","٦٠ جنيه"],["توصيل لمحافظة تانية","٢ لـ ٣ أيام","من ٩٠ جنيه"],["شحن ثقيل","حسب الوزن","حسب الطلب"],["استلام من الباب","نجيلك لحد عندك","مجاناً"]],
+ F:[["اكتب رقم الشحنة، مثلاً EG1234"]],btn:"تتبع",msg:"شحنتك خرجت للتوصيل وهتوصلك النهارده."},
+{n:"معرض الأمل للسيارات",d:"عرض سيارات وأسعارها",tag:"نموذج",a:"#5a8782",b:"#3c5754",bg:"#101a1a",ink:"#e6f1ef",card:"#18292a",h:"عربيتك الجاية مستنياك هنا",p:"سيارات مستعملة مفحوصة بضمان، وتقسيط مريح ومعاينة قبل القرار.",cta:"احجز معاينة",lt:"المعروض حالياً",xt:"احجز معاينة",
+ L:[["سيدان ٢٠٢١","٣٨ ألف كيلو","٧٥٠ ألف جنيه"],["هاتشباك ٢٠٢٢","أوتوماتيك","٦٢٠ ألف جنيه"],["SUV ٢٠٢٠","٤ كاميرات","١٫١ مليون جنيه"],["ميني فان ٢٠١٩","٧ راكب","٥٤٠ ألف جنيه"]],
+ F:[["اسمك"],["رقم موبايلك","","tel"],["اختار العربية","سيدان","هاتشباك","SUV","ميني فان"]],btn:"احجز",msg:"تم حجز المعاينة، هنكلمك لتحديد الميعاد."},
+{n:"حمو",d:"موقع بورتفوليو شخصي لمطوّر ومصمم مواقع",tag:"بورتفوليو",a:"#d98a6c",b:"#d9b36b",bg:"#161b1e",ink:"#f1f1ee",card:"#1e252b",h:"أنا حمو، بعمل مواقع",p:"بصمم وببرمج مواقع للمحلات والعيادات والشركات. كلمني على واتساب: 01090085723",cta:"كلمني",lt:"أعمالي",xt:"تواصل معايا",
+ L:[["موقع تعريفي","صفحات وخدمات وتواصل",""],["متجر ومنيو","منتجات بأسعارها وطلب",""],["صفحة هبوط","لإعلان أو منتج",""],["موقع بورتفوليو","لأعمالك وخبرتك",""]],
+ F:[["اسمك"],["إيميلك أو رقمك"],["محتاج إيه؟"]],btn:"ابعت",msg:"وصلتني رسالتك، هرد عليك قريب."}];
+const sv=i=>{const x=D[i],A=x.a,B=x.b;const S=[
+`<circle cx='100' cy='62' r='46' fill='#c98a3d'/><circle cx='100' cy='62' r='41' fill='#b5574a'/><circle cx='100' cy='62' r='38' fill='#f3d27a'/><circle cx='85' cy='50' r='7' fill='#b3261e'/><circle cx='112' cy='46' r='7' fill='#b3261e'/><circle cx='118' cy='72' r='7' fill='#b3261e'/><circle cx='90' cy='76' r='7' fill='#b3261e'/><circle cx='100' cy='62' r='5' fill='#4f8a3a'/>`,
+`<path d='M68 28c12-14 26-8 32-4 6-4 20-10 32 4 14 18-2 44-6 62-3 12-9 18-13 7-3-9-4-22-13-22s-10 13-13 22c-4 11-10 5-13-7-4-18-20-44-6-62z' fill='#fff'/><path d='M80 36c6-4 12-2 16 2' stroke='#d9eef0' stroke-width='4' fill='none' stroke-linecap='round'/><path d='M150 26v14M143 33h14M44 80v10M39 85h10' stroke='#fff' stroke-width='3' stroke-linecap='round'/>`,
+`<ellipse cx='100' cy='100' rx='60' ry='9' fill='rgba(0,0,0,.25)'/><path d='M58 52h84v22c0 18-14 26-42 26s-42-8-42-26z' fill='#fff'/><path d='M142 58h8c10 0 10 20 0 20h-10' stroke='#fff' stroke-width='6' fill='none'/><ellipse cx='100' cy='52' rx='42' ry='7' fill='#7a4a28'/><path d='M84 40c-8-8 8-12 0-22M104 40c-8-8 8-12 0-22M122 40c-8-8 8-12 0-22' stroke='rgba(255,255,255,.7)' stroke-width='3' fill='none' stroke-linecap='round'/>`,
+`<circle cx='100' cy='22' r='6' fill='none' stroke='#fff' stroke-width='3'/><path d='M100 28v8L52 56h96l-48-20' fill='none' stroke='#fff' stroke-width='3' stroke-linejoin='round'/><path d='M82 60h36l8 14-4 6 14 30H68l14-30-4-6z' fill='#fff'/><path d='M92 60l8 10 8-10' stroke='${A}' stroke-width='3' fill='none'/>`,
+`<rect x='20' y='40' width='96' height='52' rx='4' fill='#fff'/><path d='M116 54h34l22 20v18h-56z' fill='#e8ecff'/><path d='M124 60h22l14 14h-36z' fill='${B}'/><circle cx='52' cy='96' r='12' fill='#222'/><circle cx='52' cy='96' r='5' fill='#ccc'/><circle cx='144' cy='96' r='12' fill='#222'/><circle cx='144' cy='96' r='5' fill='#ccc'/><path d='M36 54h60M36 66h40' stroke='${A}' stroke-width='5' stroke-linecap='round'/><path d='M4 50h12M0 64h14' stroke='#fff' stroke-width='3' stroke-linecap='round' opacity='.6'/>`,
+`<path d='M20 88V74c0-6 4-10 10-11l14-4 14-14c3-3 6-4 10-4h40c6 0 10 2 14 6l12 12 14 4c6 2 8 6 8 12v14z' fill='#fff'/><path d='M62 52h28v20H50zM96 52h20c6 0 10 4 16 20H96z' fill='${B}'/><circle cx='62' cy='90' r='13' fill='#222'/><circle cx='62' cy='90' r='5' fill='#ccc'/><circle cx='148' cy='90' r='13' fill='#222'/><circle cx='148' cy='90' r='5' fill='#ccc'/>`,
+`<rect x='40' y='22' width='120' height='76' rx='6' fill='#fff'/><rect x='46' y='28' width='108' height='64' rx='3' fill='#14181c'/><path d='M56 40h30M62 52h44M62 62h26M56 72h50' stroke='${A}' stroke-width='4' stroke-linecap='round'/><path d='M114 40h30M96 62h40' stroke='${B}' stroke-width='4' stroke-linecap='round'/><path d='M24 102h152l-8 8H32z' fill='#fff'/>`];
+return `<svg viewBox='0 0 200 120' preserveAspectRatio='xMidYMid meet' aria-hidden='true'>${S[i]}</svg>`};
+const g=document.getElementById("work-grid"),dv=document.getElementById("dv"),dc=document.getElementById("dc");
+D.forEach((x,i)=>{const e=document.createElement("button");e.className="pj";
+e.innerHTML=`<div class="th" style="--a:${x.a};--b:${x.b}">${sv(i)}</div><div class="t"><h3>${x.n}</h3><p>${x.d}</p><span class="tag">${x.tag}</span></div>`;e.onclick=()=>openDemo(i);g.appendChild(e)});
+function openDemo(i){const x=D[i];
+const fs=x.F.map(f=>f.length>2&&!f[2]||f.length>3?`<select><option value="">${f[0]}</option>${f.slice(1).map(o=>`<option>${o}</option>`).join("")}</select>`:`<input placeholder="${f[0]}" type="${f[2]||"text"}">`).join("");
+dc.style.cssText=`--da:${x.a};--db:${x.b};--dbg:${x.bg};--dink:${x.ink};--dcard:${x.card}`;
+dc.innerHTML=`<header class="hero"><div class="ht"><h1>${x.h}</h1><p>${x.p}</p><a class="btn" href="#dx" onclick="document.getElementById('dx').scrollIntoView({behavior:'smooth'});return false">${x.cta}</a></div><div class="hs">${sv(i)}</div></header>
+<section><h2>${x.lt}</h2><div class="g">${x.L.map(([t,d,p])=>`<div class="c"><i>${sv(i)}</i><h3>${t}</h3><p>${d}</p>${p?`<span class="pr">${p}</span>`:""}</div>`).join("")}</div></section>
+<section id="dx"><h2>${x.xt}</h2><div class="x">${fs}<button class="btn go" id="dgo">${x.btn}</button><p id="dm" role="status"></p></div></section>`;
+document.getElementById("dgo").onclick=()=>{const f=[...dc.querySelectorAll(".x input,.x select")];document.getElementById("dm").textContent=f.every(v=>v.value.trim())?x.msg:"املا كل الخانات الأول."};
+dv.classList.add("on");dv.scrollTop=0;document.body.style.overflow="hidden";document.getElementById("bk").focus()}
+function closeDemo(){dv.classList.remove("on");document.body.style.overflow=""}
+document.getElementById("bk").onclick=closeDemo;
+addEventListener("keydown",e=>{if(e.key==="Escape")closeDemo()});
+
+document.getElementById("f").addEventListener("submit",e=>{e.preventDefault();
+const n=document.getElementById("n").value.trim(),p=document.getElementById("p").value.trim(),k=document.getElementById("k").value,d=document.getElementById("d").value.trim(),m=document.getElementById("msg");
+if(!n||!p||!d){m.textContent="اكتب اسمك ورقمك وتفاصيل المشروع الأول.";return}
+m.textContent="";
+const t=`أهلاً حامو، أنا ${n}.\nعايز: ${k}\nالتفاصيل: ${d}\nرقمي: ${p}`;
+window.open("https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(t),"_blank")});
+
+const intro=document.getElementById("intro");let done=false;
+function light(){if(done)return;done=true;intro.classList.add("lit");
+setTimeout(()=>{document.body.classList.remove("locked");intro.style.display="none"},2500)}
+intro.addEventListener("click",light);
+if(matchMedia("(prefers-reduced-motion:reduce)").matches)document.body.classList.remove("locked");
+</script>
+</body>
+</html>
